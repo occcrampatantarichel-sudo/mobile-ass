@@ -45,7 +45,7 @@ export default function Login() {
             value={email}
             onChangeText={setEmail}
             className="h-12 px-4 border"
-            placeholder="email gamita"
+            placeholder="Email"
             
             autoCapitalize="none"
           />
@@ -60,7 +60,7 @@ export default function Login() {
             value={password}
             onChangeText={setPassword}
             className="h-12 px-4 border"
-            placeholder="password nimo"
+            placeholder="Password"
             secureTextEntry
           />
           {errors.password && (
@@ -72,14 +72,14 @@ export default function Login() {
           onPress={handleLogin}
           className="h-12 rounded-full bg-blue-500 items-center justify-center"
         >
-          <Text className="text-white font-bold">Mag LOGIN</Text>
+          <Text className="text-white font-bold">LOGIN</Text>
         </TouchableOpacity>
 
         {/* register  have an account */}
           <View className="flex-row justify-center">
-            <Text className="text-gray-500">wala pakay account? </Text>
+            <Text className="text-gray-500">No account? </Text>
             <TouchableOpacity onPress={() => router.push("/register")}>
-              <Text className="text-blue-500 font-bold">Register Diri</Text>
+              <Text className="text-blue-500 font-bold">Register Here</Text>
             </TouchableOpacity>
           </View>
       </View>

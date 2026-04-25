@@ -140,13 +140,13 @@ export default function Create() {
 
       <TouchableOpacity
         onPress={handleCreateBlog}
-        className="h-12 rounded-full bg-green-500 items-center justify-center"
+        className="h-12 rounded-full bg-blue-500 items-center justify-center"
       >
         <Text className="text-white font-bold">Create Blog</Text>
       </TouchableOpacity>
     <TouchableOpacity
         onPress={router.back}
-        className="h-12 rounded-full bg-red-500 items-center justify-center"
+        className="h-12 rounded-full bg-pastel pink-500 items-center justify-center"
       >
         <Text className="text-white font-bold">balik sa balay</Text>
       </TouchableOpacity>

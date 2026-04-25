@@ -116,7 +116,7 @@ export default function Register() {
               value={name}
               onChangeText={setName}
               className="h-12 px-4 border"
-              placeholder="pangalan nimo diri"
+              placeholder="Name"
             />
             {errors.name && (
               <Text className="text-red-500 text-sm mt-1">{errors.name}</Text>
@@ -129,7 +129,7 @@ export default function Register() {
               value={email}
               onChangeText={setEmail}
               className="h-12 px-4 border"
-              placeholder="diri kay email"
+              placeholder="Email"
               autoCapitalize="none"
             />
             {errors.email && (
@@ -143,7 +143,7 @@ export default function Register() {
               value={password}
               onChangeText={setPassword}
               className="h-12 px-4 border"
-              placeholder="password ayaw ng iloveu123"
+              placeholder="Password"
               secureTextEntry
             />
             {errors.password && (
@@ -159,7 +159,7 @@ export default function Register() {
               value={password_confirmation}
               onChangeText={setPasswordConfirmation}
               className="h-12 px-4 border"
-              placeholder="balika imong password"
+              placeholder="Confirm password"
               secureTextEntry
             />
             {errors.password_confirmation && (
@@ -173,14 +173,14 @@ export default function Register() {
             onPress={handleRegister}
             className="h-12 rounded-full bg-blue-500 items-center justify-center"
           >
-            <Text className="text-white font-bold">Maghimo ug Account</Text>
+            <Text className="text-white font-bold">Create an Account</Text>
           </TouchableOpacity>
 
           {/* Already have an account */}
           <View className="flex-row justify-center">
-            <Text className="text-gray-500">naa nakay account? </Text>
+            <Text className="text-gray-500">Already have an account? </Text>
             <TouchableOpacity onPress={() => router.push("/login")}>
-              <Text className="text-blue-500 font-bold">pag Sign-in na</Text>
+              <Text className="text-green-500 font-bold"> Sign-in </Text>
             </TouchableOpacity>
           </View>
 
